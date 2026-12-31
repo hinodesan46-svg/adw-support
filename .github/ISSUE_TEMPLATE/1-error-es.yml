@@ -1,0 +1,66 @@
+name: "Reportar un error (español)"
+description: "Algo falla o no funciona como dice la página"
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: "Este reporte es público: antes de adjuntar capturas o registros, tachar nombres, IP y contraseñas. / Este relato é público: antes de anexar capturas ou registros, ocultar nomes, IPs e senhas. / Это сообщение видно всем: прежде чем прикреплять снимки экрана или логи, следует скрыть имена, IP-адреса и пароли. / 本反馈是公开的：上传截图或日志前应遮挡姓名、IP 地址和密码。 Los mods están en acceso anticipado. Solo los tres primeros campos son obligatorios. Também pode escrever em português. Можно писать по-русски. 也可以用中文填写。"
+  - type: dropdown
+    id: mod
+    attributes:
+      label: "Mod"
+      options:
+        - "Colección completa"
+        - "Alpaka Depth Works - Campaign"
+        - "Alpaka Depth Works - Core"
+        - "Alpaka Depth Works - Handbook"
+        - "Alpaka Depth Works - Handiwork"
+        - "Alpaka Depth Works - Helmet Slot"
+        - "Alpaka Depth Works - Preload"
+    validations:
+      required: true
+  - type: textarea
+    id: que
+    attributes:
+      label: "Qué se hizo y qué pasó"
+      description: "Se pueden arrastrar capturas o videos aquí."
+    validations:
+      required: true
+  - type: dropdown
+    id: modo
+    attributes:
+      label: "Modo de juego"
+      options:
+        - "Un jugador"
+        - "Multijugador, como anfitrión"
+        - "Multijugador, como cliente"
+    validations:
+      required: true
+  - type: textarea
+    id: informe
+    attributes:
+      label: 'Informe de fallas (con Preload)'
+      description: 'En el juego: «Mods ADW: avisar una falla», «Crear archivo», «Abrir la carpeta», y arrastrar aquí el archivo ADW-informe. Conviene revisarlo antes: este formulario es público.'
+    validations:
+      required: false
+  - type: input
+    id: version
+    attributes:
+      label: "Versión del juego y del mod"
+      description: "La del juego aparece en el menú principal."
+    validations:
+      required: false
+  - type: textarea
+    id: consola
+    attributes:
+      label: "Errores en rojo de la consola"
+      description: "Se abre con F3. Copiar el texto o adjuntar una captura."
+    validations:
+      required: false
+  - type: textarea
+    id: mods
+    attributes:
+      label: "Otros mods activos"
+      description: "Sin la colección completa: qué otros mods hay activos."
+    validations:
+      required: false
